@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0f18">
+<title>محل التصليح — Lazem</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+  <div id="app">
+    <header id="brand">
+      <span class="logo">LB</span>
+      <span class="brand-txt"><b>Lazem</b><small>محل التصليح</small></span>
+      <span class="spacer"></span>
+      <span class="logo yl">YL</span>
+    </header>
+    <div id="view">
+      <canvas id="stage"></canvas>
+      <div id="hud">
+        <span id="coins" class="chip">0 لان</span>
+        <span id="faults" class="chip" dir="ltr">0 / 4</span>
+      </div>
+      <div id="bigtitle"></div>
+    </div>
+    <div id="bar">
+      <div id="msg"></div>
+      <button id="power" class="power">شغّل الجهاز</button>
+      <div id="credit">حازم — Lazem · YL</div>
+    </div>
+  </div>
+  <script src="three.min.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/customers.js"></script>
+  <script src="shop.js"></script>
+</body>
+</html>
