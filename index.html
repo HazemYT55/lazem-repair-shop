@@ -3,35 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#0b0f18">
+<meta name="theme-color" content="#8f5735">
 <title>محل التصليح — Lazem</title>
 <link rel="stylesheet" href="shop.css">
 </head>
 <body>
-  <div id="app">
-    <header id="brand">
-      <span class="logo">LB</span>
-      <span class="brand-txt"><b>Lazem</b><small>محل التصليح</small></span>
-      <span class="spacer"></span>
-      <span class="logo yl">YL</span>
-    </header>
-    <div id="view">
-      <canvas id="stage"></canvas>
-      <div id="hud">
-        <span id="coins" class="chip">0 لان</span>
-        <span id="faults" class="chip" dir="ltr">0 / 4</span>
+<div id="app">
+
+  <!-- ===== the shop behind everything ===== -->
+  <div id="shop">
+    <div class="wall"></div>
+    <div class="window"><div class="city"></div></div>
+    <div class="shelf"><i></i><i></i></div>
+    <div class="floor"></div>
+    <div class="counter"></div>
+  </div>
+
+  <!-- ===== HUD ===== -->
+  <div id="hud">
+    <div class="pill day"><b id="dayNum">DAY 1</b><span class="dots" id="dayDots"></span></div>
+    <div class="pill"><span class="ico star">★</span><b id="stars">0</b></div>
+    <div class="pill money"><span class="ico coin">$</span><b id="money">0</b></div>
+    <button class="pill round" id="soundBtn">🔊</button>
+    <button class="pill round" id="pauseBtn">❚❚</button>
+  </div>
+
+  <!-- ===== screen 1: who's next ===== -->
+  <section id="screen-pick" class="screen on">
+    <h1 class="title">مين اللي بعده؟</h1>
+    <div id="cards" class="cards"></div>
+    <div class="note" id="note">🧰 جهاز واحد مستنيك تصلّحه في الورشة</div>
+  </section>
+
+  <!-- ===== screen 2: the bench ===== -->
+  <section id="screen-bench" class="screen">
+    <div class="ccard" id="ccard">
+      <div class="avatar" id="cAvatar"></div>
+      <div class="cinfo">
+        <b id="cName">—</b>
+        <small id="cDevice">—</small>
+        <span class="chip" id="cFault">—</span>
+        <div class="bar"><i id="cBar"></i></div>
       </div>
-      <div id="bigtitle"></div>
     </div>
-    <div id="bar">
-      <div id="msg"></div>
-      <button id="power" class="power">شغّل الجهاز</button>
-      <div id="credit">حازم — Lazem · YL</div>
+
+    <div class="mat">
+      <div class="device" id="device"></div>
+    </div>
+
+    <div class="tray">
+      <div class="bin" id="scrap"><span>SCRAP</span><i id="scrapCount">0</i></div>
+      <div class="parts" id="parts"><b>PARTS</b><div class="slots" id="slots"></div></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn help" id="helpBtn">؟</button>
+      <button class="btn test" id="testBtn">🔍 <span>فحص</span></button>
+      <button class="btn power" id="powerBtn">⏻ <span>شغّل</span></button>
+    </div>
+  </section>
+
+  <!-- ===== tester popup ===== -->
+  <div id="tester" class="overlay">
+    <div class="panel dark">
+      <div class="ptitle" id="testerTitle">BENCH TESTER</div>
+      <div class="tester-body" id="testerBody"></div>
+      <button class="btn wide" id="testerClose">تمام</button>
     </div>
   </div>
-  <script src="three.min.js"></script>
-  <script src="js/engine.js"></script>
-  <script src="js/customers.js"></script>
-  <script src="shop.js"></script>
+
+  <!-- ===== result card ===== -->
+  <div id="result" class="overlay">
+    <div class="panel">
+      <div class="ptitle" id="resultTitle">شغال!</div>
+      <div class="coinbig">$</div>
+      <div class="rows" id="resultRows"></div>
+      <div class="total" id="resultTotal" dir="ltr">+$0</div>
+      <div class="rep" id="resultRep">+1 سمعة</div>
+      <div class="quote" id="resultQuote"></div>
+      <button class="btn wide orange" id="nextBtn">العميل اللي بعده ←</button>
+    </div>
+  </div>
+
+  <!-- ===== dialogue ===== -->
+  <div id="dialog" class="dialog">
+    <span class="dname" id="dName">—</span>
+    <p id="dLine">—</p>
+    <span class="dtap">دوس للمتابعة</span>
+  </div>
+
+</div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
