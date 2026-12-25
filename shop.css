@@ -216,3 +216,22 @@ html,body{margin:0;height:100%;overflow:hidden;background:#6f4429;color:var(--in
 .part.gone{display:none}
 .tag{position:absolute;left:50%;top:-22px;transform:translateX(-50%);background:var(--ink);color:#fff;
   font-size:9px;padding:2px 6px;border-radius:6px;white-space:nowrap}
+
+/* ---------- أشكال العائلات الجديدة ---------- */
+.k-box{background:linear-gradient(#d9c6a8,#bfa985);border-color:#7a6446}
+.k-cylinder{background:linear-gradient(#cfd8e2,#9aa9bb);border-color:#5d6672;border-radius:34px}
+.k-cable{background:linear-gradient(#e6dcc8,#cfc0a4);border-color:#8a7760}
+.k-pad{background:linear-gradient(#4a5568,#2f3745);border-color:#1b1e24}
+.k-camera{background:linear-gradient(#3f4650,#262b33);border-color:#15181c;border-radius:26px}
+.k-tower{background:linear-gradient(#556070,#333b47);border-color:#1b1e24;border-radius:14px}
+.deco.lidline{left:14px;right:14px;top:66px;height:4px;border-radius:3px;background:rgba(0,0,0,.22)}
+.deco.badge{left:50%;top:26px;transform:translateX(-50%);width:38px;height:20px;border-radius:6px;background:rgba(255,255,255,.55)}
+.deco.capline{left:26px;right:26px;top:52px;height:4px;border-radius:3px;background:rgba(0,0,0,.18)}
+.deco.band2{left:26px;right:26px;top:112px;height:4px;border-radius:3px;background:rgba(255,255,255,.35)}
+.deco.cord{left:60px;right:60px;top:70px;height:6px;border-radius:4px;background:#3a2a1c;opacity:.35}
+.deco.padglow{left:30px;right:30px;top:26px;height:60px;border-radius:14px;background:rgba(110,220,255,.16)}
+.deco.ring{left:64px;top:48px;width:72px;height:72px;border-radius:999px;border:6px solid rgba(255,255,255,.18)}
+.deco.shoe{left:50%;top:8px;transform:translateX(-50%);width:44px;height:10px;border-radius:4px;background:rgba(0,0,0,.3)}
+.deco.slots{left:18px;right:18px;top:70px;height:60px;border-radius:8px;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 4px,transparent 4px 12px)}
+.deco.towerfoot{left:20px;right:20px;bottom:-12px;height:14px;border-radius:0 0 8px 8px;background:#15181c}
